@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<meta name="author" content="Michael Cogan">
+<title>Michael Cogan — Resume (Web Developer)</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body {
+        font-family: "Calibri", "Carlito", "Helvetica Neue", Arial, sans-serif;
+        font-size: 13px;
+        line-height: 1.4;
+        color: #1a1a1a;
+        background: #ffffff;
+        max-width: 8.5in;
+        margin: 0 auto;
+        padding: 0.5in 0.6in;
+    }
+    .name { font-size: 26px; font-weight: 700; letter-spacing: 0.5px; margin-bottom: 2px; }
+    .title { font-size: 15px; font-weight: 600; color: #2b4a6f; margin-bottom: 7px; }
+    .contact { font-size: 12px; color: #2a2a2a; margin-bottom: 16px; }
+    .contact a { color: #2a2a2a; text-decoration: none; }
+    h2 {
+        font-size: 14px; font-weight: 700; text-transform: uppercase;
+        letter-spacing: 1px; color: #1f3a5a; border-bottom: 1px solid #1f3a5a;
+        padding-bottom: 2px; margin: 15px 0 7px;
+    }
+    .entry { margin-bottom: 10px; }
+    .entry-head { display: flex; justify-content: space-between; align-items: baseline; }
+    .entry-head .role { font-weight: 700; font-size: 13px; }
+    .entry-head .org { font-style: italic; font-size: 12px; color: #333; }
+    .org a { color: inherit; }
+    .entry-head .date { font-size: 11.5px; color: #444; white-space: nowrap; }
+    ul { margin: 4px 0 0 17px; padding: 0; }
+    li { margin-bottom: 2px; font-size: 12px; }
+    .skills-line { font-size: 12px; line-height: 1.55; }
+    .skills-line strong { color: #1f3a5a; }
+    .summary { font-size: 12px; }
+    .certs { font-size: 12px; line-height: 1.5; }
+    .proj-tech { font-size: 10.5px; color: #444; font-style: italic; }
+    .proj-title { font-weight: 700; font-size: 12.5px; }
+    /* Keep section headings with their first entry, and entries in one piece, when printing. */
+    .entry, .keep { break-inside: avoid; }
+    /* Plain letters instead of fi/ti/fl ligatures, so ATS text extraction reads words correctly. */
+    body { font-variant-ligatures: none; font-feature-settings: "liga" 0, "clig" 0; }
+    /* One-page layout: tighter spacing than the original two-page version. */
+    body { padding: 0.15in 0.45in 0; line-height: 1.3; }
+    .name { font-size: 24px; }
+    .title { font-size: 14px; margin-bottom: 4px; }
+    .contact { margin-bottom: 6px; font-size: 11.5px; }
+    h2 { font-size: 13px; margin: 9px 0 4px; }
+    .entry { margin-bottom: 5px; }
+    ul { margin-top: 2px; }
+    li, .summary, .skills-line, .certs { font-size: 11.5px; }
+    li { margin-bottom: 1px; }
+    .skills-line { line-height: 1.4; }
+    .org { font-size: 11.5px; }
+    .creds { font-size: 11.5px; font-weight: 700; color: #1f3a5a; margin: -2px 0 6px; }
+    .client { margin: 4px 0 0; }
+    .client-head { display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; }
+    .client-head .who { font-weight: 700; }
+    .client-head .stack { font-size: 10.5px; color: #444; font-style: italic; }
+    .client ul { margin-top: 1px; }
+    .client-head a, .proj-title a { color: inherit; text-decoration: none; }
+</style>
+</head>
+<body>
+
+    <div class="name">Michael Cogan</div>
+    <div class="title">Web Developer · HTML, CSS, JavaScript, Node.js, PostgreSQL, Astro</div>
+    <div class="contact">
+        Orlando, FL &nbsp;|&nbsp; (612) 594-0722 &nbsp;|&nbsp;
+        <a href="mailto:michaelcogan497@gmail.com">michaelcogan497@gmail.com</a> &nbsp;|&nbsp;
+        <a href="https://github.com/mothman01">github.com/mothman01</a> &nbsp;|&nbsp;
+        <a href="https://resume.heigen.io/services.html">resume.heigen.io/services.html</a>
+    </div>
+
+    <h2>Summary</h2>
+    <p class="summary">Freelance web developer and engineering student (B.S. expected May 2028) seeking a part-time web development role. Builds and launches fast, mobile-friendly websites for small businesses end to end: gathering requirements from non-technical owners, front end, Node.js and PostgreSQL back end, security, and hosting.</p>
+
+    <h2>Technical Skills</h2>
+    <div class="skills-line">
+        <strong>Web:</strong> HTML5, CSS3 (responsive, mobile-first), JavaScript, Node.js/Express, Astro, PostgreSQL, REST APIs<br>
+        <strong>Also:</strong> Python/Flask, SQL, SQLite, Git/GitHub, accessibility (semantic HTML, keyboard and contrast), page-speed tuning<br>
+        <strong>Security:</strong> bcrypt password hashing, CSRF protection, HTML sanitization, login rate-limiting, Helmet security headers<br>
+        <strong>Hosting:</strong> Linux server administration, systemd, Cloudflare (DNS, Tunnel), GitHub Pages, Render, Neon &nbsp;·&nbsp; <strong>Other:</strong> C, C++, Java
+    </div>
+
+    <div class="keep">
+    <h2>Experience</h2>
+    <div class="entry">
+        <div class="entry-head">
+            <span><span class="role">Freelance Web Developer</span> — Self-employed, Orlando, FL (remote clients)</span>
+            <span class="date">Sep 2026 — Present</span>
+        </div>
+        <div class="client">
+            <div class="client-head">
+                <span><span class="who">Front Line Refinement</span> — firearms coaching business (paid contract) &nbsp;|&nbsp; <a href="https://frontlinerefinement.com">frontlinerefinement.com</a></span>
+                <span class="stack">Node.js · Express · PostgreSQL</span>
+            </div>
+            <ul>
+                <li>Gathered requirements from a non-technical owner and delivered a production site they update themselves through a custom content-management admin panel.</li>
+                <li>Built online liability waivers and an appointment calendar that detects booking conflicts, on an Express back end with PostgreSQL (Neon).</li>
+                <li>Secured the admin panel with bcrypt, login rate-limiting, double-submit-cookie CSRF protection, allowlist HTML sanitization, and Helmet headers.</li>
+                <li>Self-hosted on my own Ubuntu server as a systemd service behind a Cloudflare Tunnel, with no open inbound ports.</li>
+            </ul>
+        </div>
+        <div class="client">
+            <div class="client-head">
+                <span><span class="who">3D printing shop</span> — searchable product catalog web app</span>
+                <span class="stack">Flask · PostgreSQL · Render</span>
+            </div>
+            <ul>
+                <li>Built a product catalog customers can search and browse by type, with each listing linked straight to the shop&rsquo;s Etsy checkout.</li>
+                <li>Backed it with a Flask app and a Neon PostgreSQL database so the catalog stays organized and easy to update; deployed live on Render.</li>
+            </ul>
+        </div>
+    </div>
+    </div>
+    <div class="entry">
+        <div class="entry-head">
+            <span><span class="role">Infantry Section Leader</span> — U.S. Army National Guard, River Falls, WI</span>
+            <span class="date">2018 — 2024</span>
+        </div>
+        <ul>
+            <li>Led an infantry section through training and deployments, including COVID-19 relief missions; held a Secret clearance.</li>
+            <li>Kept network and electronic equipment mission-ready and trained groups of up to 100 soldiers on technical systems.</li>
+        </ul>
+    </div>
+    <div class="entry">
+        <div class="entry-head">
+            <span><span class="role">Assistant Researcher</span> — Rings Research Group, Orlando, FL</span>
+            <span class="date">May 2025 — Jul 2026</span>
+        </div>
+        <ul>
+            <li>Built Python (NumPy, Matplotlib) processing for NASA stellar occultation data, turning raw measurements into charts and summaries for the team.</li>
+        </ul>
+    </div>
+    <div class="entry">
+        <div class="entry-head">
+            <span><span class="role">Physics &amp; Mathematics Tutor</span> — Educate 2 Elevate, Orlando, FL</span>
+            <span class="date">Jan 2026 — Jun 2026</span>
+        </div>
+        <ul>
+            <li>Explained calculus-based physics in plain terms, writing custom material and adapting sessions to each student.</li>
+        </ul>
+    </div>
+
+    <div class="keep">
+    <h2>Projects</h2>
+    <div class="entry">
+        <div class="entry-head">
+            <span class="proj-title">Portfolio Site — <a href="https://resume.heigen.io">resume.heigen.io</a></span>
+            <span class="proj-tech">HTML · CSS · JavaScript · GitHub Pages · Cloudflare</span>
+        </div>
+        <ul>
+            <li>Hand-coded responsive site with light and dark themes, an SVG icon sprite in place of an icon font, and print-ready resume pages.</li>
+        </ul>
+    </div>
+    </div>
+    <div class="entry">
+        <div class="entry-head">
+            <span class="proj-title">Oscillating Systems Simulator (team project)</span>
+            <span class="proj-tech">Flask · Plotly · Pyodide (WebAssembly)</span>
+        </div>
+        <ul>
+            <li>Interactive browser simulation of damped and driven oscillators, with a version that runs SciPy entirely client-side.</li>
+        </ul>
+    </div>
+    <div class="entry">
+        <div class="entry-head">
+            <span class="proj-title">NumPy — Open-Source Contribution</span>
+            <span class="proj-tech">C · code review</span>
+        </div>
+        <ul>
+            <li>Fixed a memory leak in NumPy&rsquo;s C core; passed maintainer review and merged as numpy#31750.</li>
+        </ul>
+    </div>
+
+    <h2>Education</h2>
+    <div class="entry">
+        <div class="entry-head">
+            <span><span class="role">B.S. Electrical &amp; Computer Engineering Technology</span> — Valencia College, Orlando, FL</span>
+            <span class="date">Expected May 2028</span>
+        </div>
+        <div class="org">Concentration: Computer Systems Technology &nbsp;·&nbsp; A.A. Physics, Valencia College (2025)</div>
+    </div>
+
+    <h2>Certifications</h2>
+    <div class="certs">Intro to Software Engineering (IBM) &nbsp;·&nbsp; CI/CD for Software Developers (Codio) &nbsp;·&nbsp; HackerRank: Software Engineer, Python (Basic)</div>
+
+</body>
+</html>

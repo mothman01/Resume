@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Services | Fast, Mobile-Friendly Websites for Small Businesses | Michael Cogan</title>
+    <meta
+        name="description"
+        content="Fast, mobile-friendly websites for small businesses, from a one-page site to online booking, digital waivers and admin panels. Based in Orlando, FL. Free quotes."
+    >
+    <meta name="theme-color" content="#ffffff">
+    <meta name="color-scheme" content="light dark">
+    <meta property="og:title" content="Fast, mobile-friendly websites for small businesses">
+    <meta property="og:description" content="Websites, online booking, digital waivers and admin panels for small businesses. Based in Orlando, FL. Free quotes.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://resume.heigen.io/services.html">
+    <meta property="og:image" content="https://resume.heigen.io/profile.jpg">
+    <meta property="og:image:alt" content="Photo of Michael Cogan">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://resume.heigen.io/services.html">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <script>
+        // Use the theme saved on the main site, if any; otherwise follow the system setting.
+        (function () {
+            try {
+                var saved = localStorage.getItem("resume_theme");
+                if (saved === "light" || saved === "dark") {
+                    document.documentElement.setAttribute("data-theme", saved);
+                }
+            } catch (error) { /* storage blocked; the system setting applies */ }
+        })();
+    </script>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --bg-alt: #f3f6fa;
+            --card: #ffffff;
+            --text: #1a2333;
+            --muted: #4b5563;
+            --border: #dbe1e8;
+            --accent: #0f5fa8;
+            --accent-hover: #0b4a85;
+            --accent-soft: rgba(15, 95, 168, 0.08);
+            --on-accent: #ffffff;
+            --shadow: 0 10px 30px rgba(16, 24, 40, 0.07);
+        }
+        :root[data-theme="dark"] {
+            --bg: #0b0f19;
+            --bg-alt: #0f1626;
+            --card: #111827;
+            --text: #e2e8f0;
+            --muted: #a3b1c4;
+            --border: #2b3a50;
+            --accent: #2dd4bf;
+            --accent-hover: #5eead4;
+            --accent-soft: rgba(45, 212, 191, 0.10);
+            --on-accent: #04140f;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+        }
+        @media (prefers-color-scheme: dark) {
+            :root:not([data-theme="light"]) {
+                --bg: #0b0f19;
+                --bg-alt: #0f1626;
+                --card: #111827;
+                --text: #e2e8f0;
+                --muted: #a3b1c4;
+                --border: #2b3a50;
+                --accent: #2dd4bf;
+                --accent-hover: #5eead4;
+                --accent-soft: rgba(45, 212, 191, 0.10);
+                --on-accent: #04140f;
+                --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+            }
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            font-size: 17px;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--bg);
+            -webkit-text-size-adjust: 100%;
+        }
+        a { color: var(--accent); }
+        a:hover { color: var(--accent-hover); }
+        :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+        img { max-width: 100%; display: block; }
+
+        .wrap { width: min(1080px, 100% - 2.5rem); margin-inline: auto; }
+        section { padding: 4.5rem 0; }
+        section.alt { background: var(--bg-alt); border-block: 1px solid var(--border); }
+        h1, h2, h3 { line-height: 1.2; letter-spacing: -0.01em; }
+        h2 { font-size: clamp(1.6rem, 3.5vw, 2.1rem); margin-bottom: 0.6rem; }
+        .lede { color: var(--muted); max-width: 46rem; margin-bottom: 2.25rem; }
+
+        .skip { position: absolute; left: -999px; top: 0.5rem; background: var(--card); padding: 0.5rem 1rem; z-index: 10; }
+        .skip:focus { left: 0.5rem; }
+
+        /* Header */
+        header.top {
+            position: sticky; top: 0; z-index: 5;
+            background: color-mix(in srgb, var(--bg) 92%, transparent);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border);
+        }
+        header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.7rem 0; }
+        .brand { font-weight: 700; color: var(--text); text-decoration: none; }
+        .brand span { color: var(--muted); font-weight: 500; }
+        nav.links { display: flex; gap: 1.25rem; align-items: center; }
+        nav.links a:not(.btn) { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+        nav.links a:not(.btn):hover { color: var(--text); }
+        @media (max-width: 720px) { nav.links a:not(.btn) { display: none; } }
+        @media (max-width: 440px) { .brand span { display: none; } }
+        .brand, nav.links .btn { white-space: nowrap; }
+
+        /* Buttons */
+        .btn {
+            display: inline-block; text-decoration: none; font-weight: 650;
+            padding: 0.8rem 1.4rem; border-radius: 10px; border: 2px solid var(--accent);
+            background: var(--accent); color: var(--on-accent); line-height: 1.2;
+        }
+        .btn:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--on-accent); }
+        .btn.ghost { background: transparent; color: var(--accent); }
+        .btn.ghost:hover { background: var(--accent-soft); color: var(--accent); }
+        .btn.small { padding: 0.5rem 1rem; font-size: 0.95rem; }
+
+        /* Hero */
+        .hero { padding: 5rem 0 4rem; }
+        .hero h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); max-width: 17ch; margin-bottom: 1.1rem; }
+        .hero p.sub { font-size: 1.2rem; color: var(--muted); max-width: 40rem; margin-bottom: 2rem; }
+        .hero .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-bottom: 2rem; }
+        .facts { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; list-style: none; color: var(--muted); font-size: 0.95rem; }
+        .facts li::before { content: "✓"; color: var(--accent); font-weight: 700; margin-right: 0.45rem; }
+
+        /* About */
+        .about { display: grid; grid-template-columns: 180px 1fr; gap: 2.5rem; align-items: center; }
+        .about img { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 4px solid var(--card); box-shadow: var(--shadow); }
+        .about p + p { margin-top: 0.9rem; }
+        @media (max-width: 640px) {
+            .about { grid-template-columns: 1fr; gap: 1.5rem; }
+            .about img { width: 130px; height: 130px; }
+        }
+
+        /* Pricing */
+        /* 4 across, then 2 by 2, then stacked: never three plus a lone card. */
+        .tiers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+        @media (max-width: 1000px) { .tiers { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 560px) { .tiers { grid-template-columns: 1fr; } }
+        .tier {
+            background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+            padding: 1.6rem 1.4rem; box-shadow: var(--shadow); display: flex; flex-direction: column;
+        }
+        .tier h3 { font-size: 1.2rem; margin-bottom: 0.2rem; }
+        .tier .for { color: var(--muted); font-size: 0.93rem; margin-bottom: 1rem; }
+        .price { margin-bottom: 1.1rem; }
+        .price small { display: block; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; }
+        .price strong { font-size: 2rem; line-height: 1.1; }
+        .price strong span { font-size: 1rem; font-weight: 500; color: var(--muted); }
+        .tier ul { list-style: none; font-size: 0.95rem; display: grid; gap: 0.45rem; }
+        .tier li { padding-left: 1.4rem; position: relative; }
+        .tier li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+        .fineprint { color: var(--muted); font-size: 0.92rem; margin-top: 1.5rem; }
+
+        /* Case studies */
+        .cases { display: grid; gap: 1.5rem; }
+        .case {
+            background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+            padding: 1.8rem; box-shadow: var(--shadow);
+            display: grid; grid-template-columns: 1fr 1.6fr; gap: 2rem;
+        }
+        .case .kicker { color: var(--accent); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+        .case h3 { font-size: 1.4rem; margin: 0.3rem 0 0.6rem; }
+        .case .goal { color: var(--muted); margin-bottom: 1.2rem; }
+        .case h4 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 0.5rem; }
+        .case ul { padding-left: 1.2rem; display: grid; gap: 0.4rem; margin-bottom: 1.2rem; }
+        .case .result { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: 0.8rem 1rem; border-radius: 0 8px 8px 0; }
+        .case .note { display: block; color: var(--muted); font-size: 0.85rem; margin-top: 0.5rem; }
+        @media (max-width: 760px) { .case { grid-template-columns: 1fr; gap: 1rem; padding: 1.4rem; } }
+
+        /* Steps */
+        .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; list-style: none; counter-reset: step; }
+        @media (max-width: 900px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
+        .steps li { counter-increment: step; padding: 1.3rem; border: 1px solid var(--border); border-radius: 14px; background: var(--card); }
+        .steps li::before {
+            content: counter(step); display: grid; place-items: center;
+            width: 2.1rem; height: 2.1rem; border-radius: 50%;
+            background: var(--accent); color: var(--on-accent); font-weight: 700; margin-bottom: 0.8rem;
+        }
+        .steps h3 { font-size: 1.1rem; margin-bottom: 0.3rem; }
+        .steps p { color: var(--muted); font-size: 0.95rem; }
+
+        /* Testimonials */
+        .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
+        .quotes figure { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.5rem; }
+        .quotes blockquote { font-size: 1.05rem; margin-bottom: 1rem; }
+        .quotes figcaption { color: var(--muted); font-size: 0.92rem; }
+
+        /* Contact */
+        .contact { text-align: center; }
+        .contact .lede { margin-inline: auto; }
+        .contact .email { margin-top: 1.1rem; color: var(--muted); font-size: 0.95rem; }
+
+        footer { border-top: 1px solid var(--border); padding: 2rem 0; color: var(--muted); font-size: 0.9rem; }
+        footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; }
+    </style>
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="top">
+        <div class="wrap">
+            <a class="brand" href="#main">Michael Cogan <span>· Web Services</span></a>
+            <nav class="links" aria-label="Page sections">
+                <a href="#pricing">Pricing</a>
+                <a href="#work">Work</a>
+                <a href="#process">How it works</a>
+                <a class="btn small" href="#contact">Get a free quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero">
+            <div class="wrap">
+                <h1>Fast, mobile-friendly websites for small businesses</h1>
+                <p class="sub">
+                    I build websites that look right on every phone, load quickly, and help customers
+                    find you, plus time-savers like online booking and digital waivers.
+                </p>
+                <div class="actions">
+                    <a class="btn" href="#contact">Get a free quote</a>
+                    <a class="btn ghost" href="#work">See my work</a>
+                </div>
+                <ul class="facts">
+                    <li>Based in Orlando, FL</li>
+                    <li>Work directly with me, no agency</li>
+                    <li>Written quote before any work starts</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="alt" id="about" aria-labelledby="about-title">
+            <div class="wrap about">
+                <img src="profile.webp" alt="Michael Cogan" width="180" height="180" loading="lazy" decoding="async">
+                <div>
+                    <h2 id="about-title">Hi, I'm Michael</h2>
+                    <p>
+                        I'm a web developer in Orlando. I design, build, and host websites for small
+                        businesses, and I handle the technical side so you can run your business.
+                        You'll talk to the person actually building your site, in plain English.
+                    </p>
+                    <p>
+                        I'm finishing a B.S. in Electrical &amp; Computer Engineering Technology at
+                        Valencia College, and before that I served six years in the Army National Guard.
+                        I take deadlines and follow-through seriously.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" aria-labelledby="pricing-title">
+            <div class="wrap">
+                <h2 id="pricing-title">What I offer</h2>
+                <p class="lede">
+                    Every site works on phones, tablets, and computers, loads fast, and is set up so
+                    Google can find it. Pick a starting point, and I'll send a written quote for exactly
+                    what you need.
+                </p>
+                <div class="tiers">
+                    <article class="tier">
+                        <h3>One-page site</h3>
+                        <p class="for">New businesses, solo services, a simple online presence</p>
+                        <p class="price"><small>Starting at</small><strong>$500</strong></p>
+                        <ul>
+                            <li>One page: services, hours, location, and contact</li>
+                            <li>Click-to-call and a contact form</li>
+                            <li>Mobile-friendly and fast</li>
+                            <li>Basic Google search setup</li>
+                        </ul>
+                    </article>
+                    <article class="tier">
+                        <h3>Small business site</h3>
+                        <p class="for">Established businesses that need more room</p>
+                        <p class="price"><small>Starting at</small><strong>$1,200</strong></p>
+                        <ul>
+                            <li>Up to 5 pages</li>
+                            <li>Booking or quote-request forms</li>
+                            <li>Photo galleries and service menus</li>
+                            <li>Everything in the one-page site</li>
+                        </ul>
+                    </article>
+                    <article class="tier">
+                        <h3>Custom web app</h3>
+                        <p class="for">When you need the site to do real work for you</p>
+                        <p class="price"><small>Starting at</small><strong>$2,500</strong></p>
+                        <ul>
+                            <li>Admin panel so you update the site yourself</li>
+                            <li>Online waivers and forms customers sign</li>
+                            <li>Booking calendar that prevents double-booking</li>
+                            <li>Product catalogs, logins, and databases</li>
+                        </ul>
+                    </article>
+                    <article class="tier">
+                        <h3>Care plan</h3>
+                        <p class="for">Keep your site running without thinking about it</p>
+                        <p class="price"><small>Starting at</small><strong>$50<span>/month</span></strong></p>
+                        <ul>
+                            <li>Hosting</li>
+                            <li>Security updates</li>
+                            <li>Small text and photo edits</li>
+                            <li>One person to call when something's off</li>
+                        </ul>
+                    </article>
+                </div>
+                <p class="fineprint">Final prices depend on the number of pages and features. Not sure which fits? Ask, and I'll recommend one.</p>
+            </div>
+        </section>
+
+        <section class="alt" id="work" aria-labelledby="work-title">
+            <div class="wrap">
+                <h2 id="work-title">Recent work</h2>
+                <p class="lede">Real projects for real businesses, and what changed for them.</p>
+                <div class="cases">
+                    <article class="case">
+                        <div>
+                            <p class="kicker">Firearms coaching</p>
+                            <h3>Front Line Refinement</h3>
+                            <p class="goal">
+                                The owner needed a professional website, a way for clients to book
+                                sessions and sign liability waivers, and the ability to update it all
+                                without calling a developer.
+                            </p>
+                            <a class="btn ghost small" href="https://frontlinerefinement.com" target="_blank" rel="noopener noreferrer">Visit the site</a>
+                        </div>
+                        <div>
+                            <h4>What I built</h4>
+                            <ul>
+                                <li>A complete business website with a private admin panel</li>
+                                <li>Online liability waivers, so there's no paper to chase</li>
+                                <li>A booking calendar that catches double-bookings</li>
+                                <li>Secure logins and protection against common attacks</li>
+                                <li>Hosting and setup, handled end to end</li>
+                            </ul>
+                            <p class="result"><strong>Result:</strong> the owner updates the site on their own, and clients sign waivers online instead of on paper.</p>
+                        </div>
+                    </article>
+
+                    <article class="case">
+                        <div>
+                            <p class="kicker">Retail · 3D printing</p>
+                            <h3>3D printing shop</h3>
+                            <p class="goal">
+                                The shop wanted one place where customers could browse every product by
+                                type, then buy through the Etsy store they already use.
+                            </p>
+                            <a class="btn ghost small" href="https://threed-printing-website-ej38.onrender.com/" target="_blank" rel="noopener noreferrer">View the catalog</a>
+                            <span class="note">On free hosting: the first visit can take about 20 seconds to load.</span>
+                        </div>
+                        <div>
+                            <h4>What I built</h4>
+                            <ul>
+                                <li>A searchable product catalog, organized by type</li>
+                                <li>Each product linked straight to its Etsy checkout</li>
+                                <li>A database behind it so new products are easy to add</li>
+                            </ul>
+                            <p class="result"><strong>Result:</strong> customers can see the whole product line in one place, and buying still happens through the shop's existing Etsy checkout.</p>
+                        </div>
+                    </article>
+
+                    <!-- Third case study: copy one <article class="case"> block above, fill it in, and paste it here. -->
+                </div>
+            </div>
+        </section>
+
+        <section id="process" aria-labelledby="process-title">
+            <div class="wrap">
+                <h2 id="process-title">How it works</h2>
+                <p class="lede">No jargon and no surprises.</p>
+                <ol class="steps">
+                    <li>
+                        <h3>Free call</h3>
+                        <p>Tell me about your business and what you want the site to do.</p>
+                    </li>
+                    <li>
+                        <h3>Written quote</h3>
+                        <p>You get a clear price and plan before any work starts.</p>
+                    </li>
+                    <li>
+                        <h3>Build and review</h3>
+                        <p>You see the site as it comes together and ask for changes.</p>
+                    </li>
+                    <li>
+                        <h3>Launch</h3>
+                        <p>I put it live on your domain and show you how to update it.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!--
+            Testimonials: hidden until there are real quotes. To show them, remove the
+            "hidden" attribute below and fill in each <figure> with the client's own words
+            and their name and business, with their permission.
+        -->
+        <section class="alt" id="testimonials" aria-labelledby="testimonials-title" hidden>
+            <div class="wrap">
+                <h2 id="testimonials-title">What clients say</h2>
+                <div class="quotes">
+                    <figure>
+                        <blockquote>“Client's quote here.”</blockquote>
+                        <figcaption>Name, Business</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact alt" id="contact" aria-labelledby="contact-title">
+            <div class="wrap">
+                <h2 id="contact-title">Let's talk about your website</h2>
+                <p class="lede">Send a quick note about your business and what you need. I'll reply with next steps and a free quote.</p>
+                <a class="btn" href="mailto:michaelcogan497@gmail.com?subject=Website%20quote%20request">Email me for a free quote</a>
+                <p class="email">or write to <a href="mailto:michaelcogan497@gmail.com">michaelcogan497@gmail.com</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <span>© 2026 Michael Cogan · Orlando, FL</span>
+            <a href="https://resume.heigen.io/">Resume and other projects</a>
+        </div>
+    </footer>
+</body>
+</html>
