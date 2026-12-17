@@ -1,7 +1,8 @@
 # Freelance platform profile (Upwork, Fiverr, Contra, etc.)
 
-Copy-paste text for freelance marketplaces. It uses the same packages and case studies as
-`services.html`, so keep them in sync when either changes. This file isn't published on the site
+Copy-paste text for freelance marketplaces. It uses the same packages and case studies as the
+Lamp & Grid site (https://lampandgrid.com, repo `~/repos/lampandgrid`, file `index.html`), so keep
+them in sync when either changes. This file isn't published on the site
 (it's excluded in `_config.yml`).
 
 ---
@@ -75,7 +76,7 @@ Python · Flask
   type, with each item linked straight to its Etsy checkout, and a database behind it so new
   products are easy to add.
 
-### 3. (Third case study: add here when ready, and add it to `services.html` too)
+### 3. (Third case study: add here when ready, and add it to the Lamp & Grid site too)
 
 ## Packages (Upwork Project Catalog / Fiverr gig tiers)
 
@@ -94,4 +95,4 @@ care plan as a gig extra or a separate gig.)
 None posted yet. Upwork lets you ask past clients for a testimonial about work done off the
 platform (Profile → Testimonials → Request a client testimonial). Ask Front Line Refinement and
 Mona's 3D Prints, and once you have their words, add the same quotes to the hidden testimonials
-section in `services.html`.
+section on the Lamp & Grid site (`index.html`).
