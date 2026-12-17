@@ -27,7 +27,7 @@ Copy-paste text for freelance marketplaces. It uses the same packages and case s
 > • Front Line Refinement (firearms coaching): a full business site with a private admin panel,
 >   online liability waivers, and a booking calendar that catches double-bookings. The owner now
 >   updates the site on their own.
-> • 3D printing shop: a searchable product catalog organized by type, with every product linked
+> • Mona's 3D Prints: a searchable product catalog organized by type, with every product linked
 >   straight to the shop's Etsy checkout.
 >
 > What I can build for you:
@@ -64,9 +64,9 @@ Python · Flask
   catches double-bookings, secured the logins against common attacks, and handled hosting. The
   owner now updates the site on their own, and clients sign waivers online instead of on paper.
 
-### 2. 3D printing shop: searchable product catalog
+### 2. Mona's 3D Prints: searchable product catalog
 
-- **Link:** https://threed-printing-website-ej38.onrender.com/ (free hosting: first load can take ~20 seconds)
+- **Link:** https://threed-printing-website-ej38.onrender.com/ (free hosting: first load can take up to a minute)
 - **Role:** Sole developer
 - **Skills:** Python, Flask, PostgreSQL, HTML5, CSS3
 - **Description:**
@@ -92,6 +92,6 @@ care plan as a gig extra or a separate gig.)
 ## Testimonials
 
 None posted yet. Upwork lets you ask past clients for a testimonial about work done off the
-platform (Profile → Testimonials → Request a client testimonial). Ask Front Line Refinement and the
-3D printing shop, and once you have their words, add the same quotes to the hidden testimonials
+platform (Profile → Testimonials → Request a client testimonial). Ask Front Line Refinement and
+Mona's 3D Prints, and once you have their words, add the same quotes to the hidden testimonials
 section in `services.html`.
